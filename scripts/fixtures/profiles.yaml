@@ -1,0 +1,13 @@
+current: fixture-current
+items:
+- uid: fixture-current
+  type: remote
+  name: Fixture
+  selected:
+  - name: 节点选择
+    now: 🇭🇰香港高速01|BGP|CMCU
+  - name: 🎬 流媒体
+    now: 🇸🇬新加坡高速01|BGP|CTCU
+- uid: fixture-other
+  type: local
+  name: Other
